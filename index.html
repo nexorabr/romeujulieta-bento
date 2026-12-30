@@ -1,0 +1,135 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Romeu &amp; Julieta | Café e Confeitaria em Bento Gonçalves</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--az:#15203b;--az2:#0e1629;--ouro:#c9a24b;--ouroesc:#7a5c16;--rosa:#e3bdb3;--creme:#f8f0e4;--cacau:#2a1810;--pad:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+html{scroll-behavior:smooth}
+body{font-family:Figtree,system-ui,sans-serif;background:var(--creme);color:var(--cacau);font-size:17px;line-height:1.55;padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:Forum,serif;font-weight:400;line-height:1.08}
+section{padding:72px var(--pad)}
+.w{max-width:1120px;margin:0 auto}
+.rot{font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--ouroesc);margin-bottom:14px;display:block}
+.esc .rot{color:var(--ouro)}
+h2{font-size:clamp(34px,6vw,56px);margin-bottom:18px}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;background:var(--ouro);color:var(--az2);font-weight:600;text-decoration:none;border-radius:2px;letter-spacing:.04em}
+.bt.v{background:transparent;color:var(--creme);border:1px solid var(--ouro)}
+.esc{background:var(--az);color:var(--creme)}
+/* topo */
+.hero{padding:0;background:var(--az2);color:var(--creme)}
+.hero .pic{aspect-ratio:4/3.4}.hero .pic img{width:100%;height:100%;object-fit:cover}
+.hero .tx{padding:40px var(--pad) 56px;border-top:3px double var(--ouro)}
+.hero h1{font-size:clamp(46px,12vw,92px);margin:8px 0 18px}
+.hero h1 em{font-style:normal;color:var(--ouro)}
+.hero p{max-width:30em;color:#e8dccb;margin-bottom:28px}
+.hero .bs{display:flex;flex-wrap:wrap;gap:12px}
+@media(min-width:900px){.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:min(100vh,820px)}.hero .pic{order:2;aspect-ratio:auto}.hero .tx{order:1;border:0;display:flex;flex-direction:column;justify-content:center;padding:60px 6vw}}
+/* faixa */
+.fx{background:var(--rosa);padding:30px var(--pad);text-align:center;font-family:Forum,serif;font-size:clamp(22px,4vw,32px);color:var(--az2)}
+.fx small{display:block;font-family:Figtree;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin-top:6px}
+/* vitrine */
+.vit{display:grid;gap:44px;margin-top:36px}
+.it .pic{aspect-ratio:4/4.4;border:1px solid var(--ouro);padding:8px;background:#fff}
+.it .pic img{width:100%;height:100%;object-fit:cover}
+.it.wide .pic{aspect-ratio:4/3.4}
+.it .tx{padding:20px 0 0;display:grid;gap:8px;justify-items:start}
+.n{font-family:Forum;color:var(--ouroesc);font-size:20px}
+.it h3{font-size:34px}
+.lk{margin-top:6px;color:var(--az);font-weight:600;border-bottom:2px solid var(--ouro);text-decoration:none;padding:12px 0 2px;min-height:48px}
+@media(min-width:900px){.vit{grid-template-columns:repeat(6,minmax(0,1fr));gap:48px 32px}.it{grid-column:span 2}.it.wide{grid-column:span 3}.it:nth-child(3){grid-column:span 2}}
+/* ocasioes */
+.oc ul{list-style:none;padding:0;display:grid;gap:0;margin-top:28px}
+.oc li{display:grid;gap:4px;padding:26px 0;border-top:1px solid rgba(201,162,75,.4)}
+.oc li b{font-family:Forum;font-weight:400;font-size:32px;color:var(--ouro)}
+.oc li span{color:#d9cdbc}
+@media(min-width:900px){.oc ul{grid-template-columns:repeat(4,1fr);gap:32px}.oc li{border-top:1px solid rgba(201,162,75,.4)}}
+/* frase */
+.fr{background:var(--rosa);text-align:center;padding:96px var(--pad)}
+.fr p{font-family:Forum;font-size:clamp(32px,7vw,64px);line-height:1.12;color:var(--az2);max-width:16em;margin:0 auto}
+/* loja */
+.lj{display:grid;gap:28px;margin-top:30px}
+.lj .pic{aspect-ratio:4/5;overflow:hidden}.lj .pic img{width:100%;height:100%;object-fit:cover}
+.lj p{margin-bottom:12px}
+.lj address{font-style:normal;border-left:3px solid var(--ouro);padding-left:16px;margin:18px 0 22px}
+@media(min-width:900px){.lj{grid-template-columns:1fr 1fr 1fr;align-items:start}.lj .col{padding:0 10px}}
+/* galeria */
+.gl{display:grid;gap:14px;margin-top:28px}
+.gl .pic{overflow:hidden;aspect-ratio:4/3}.gl .pic img{width:100%;height:100%;object-fit:cover}
+.gl .t{aspect-ratio:4/5}
+@media(min-width:900px){.gl{grid-template-columns:repeat(3,1fr)}}
+/* depoimentos */
+.dp .gr{display:grid;gap:18px;margin-top:28px}
+figure{background:var(--az);color:var(--creme);padding:30px 26px;border-top:3px solid var(--ouro)}
+.st{color:var(--ouro);letter-spacing:.2em;margin-bottom:14px}
+blockquote{font-family:Forum;font-size:22px;line-height:1.35;margin-bottom:16px}
+figcaption{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--rosa)}
+@media(min-width:900px){.dp .gr{grid-template-columns:1fr 1fr}}
+/* pedido */
+.pd form{margin-top:28px;display:grid;gap:18px;max-width:640px}
+.pd fieldset{border:0;padding:0;display:grid;gap:10px}
+.pd legend{font-family:Forum;font-size:26px;margin-bottom:10px}
+.pd label{display:flex;align-items:center;padding:12px 18px;border:1px solid rgba(248,240,228,.4);border-radius:2px;background:rgba(255,255,255,.04)}
+.pd label:has(input[type=checkbox]:checked){background:var(--ouro);color:var(--az2);border-color:var(--ouro);font-weight:600}
+.pd label:has(:focus-visible),.pd input[type=text]:focus-visible{outline:2px solid var(--rosa);outline-offset:2px}
+.pd input[type=text]{padding:0 14px;border:1px solid rgba(248,240,228,.4);background:#fff;color:var(--cacau);border-radius:2px;font-family:inherit}
+.pd [data-msg]{background:rgba(0,0,0,.25);padding:16px;border-left:3px solid var(--ouro);font-size:15px}
+.pd .bt{border:0}
+/* duvidas */
+details{border-top:1px solid rgba(42,24,16,.25)}details:last-child{border-bottom:1px solid rgba(42,24,16,.25)}
+summary{font-family:Forum;font-size:23px}
+details p{padding:0 0 22px;max-width:36em}
+.fq .l{margin-top:26px}
+/* horario */
+.hr ul{list-style:none;padding:0;margin:24px 0 30px;max-width:520px}
+.hr li{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-top:1px solid rgba(201,162,75,.4)}
+.hr li b{font-weight:500;color:var(--ouro)}
+.hr address{font-style:normal;margin-bottom:26px}
+footer{background:var(--az2);color:#b9ae9e;text-align:center;padding:30px var(--pad) 120px;font-size:14px}
+/* fixo */
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:20;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}.fixo .bt{width:100%;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+@media(min-width:900px){.fixo{left:auto;right:24px;width:260px}}
+</style></head><body>
+<header class="hero">
+<div class="pic" data-abre="0"><img src="img/bolo.jpg" alt="Bolo decorado da Romeu &amp; Julieta" width="1200" height="900"></div>
+<div class="tx"><span class="rot" data-abre="1" style="color:var(--ouro)">Café e confeitaria · Bento Gonçalves</span>
+<h1 data-abre="2">Romeu <em>&amp;</em> Julieta</h1>
+<p data-abre="3">Ateliê de doces e cafeteria. Bolo decorado, doce de colher e café bem tirado, para o seu dia ficar mais doce.</p>
+<div class="bs" data-abre="4"><a data-btn class="bt" href="https://wa.me/5554984074682?text=Oi%2C%20Romeu%20%26%20Julieta%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir pelo WhatsApp</a><a data-btn class="bt v" href="#vitrine">Ver os doces</a></div></div>
+</header>
+<div class="fx"><span style="font-family:system-ui,sans-serif">4,2</span> no Google, de 50 avaliações<small>R. 13 de Maio, 977 · São Bento</small></div>
+<section id="vitrine"><div class="w"><span class="rot">Da casa</span><h2>Escolha o que vai com o seu café</h2><p>Toque em “Pedir este” e a mensagem já sai pronta no WhatsApp.</p>
+<div class="vit">
+<article class="it" data-entra="foto"><div class="pic"><img src="img/sobremesa.jpg" alt="Sobremesa de chocolate" loading="lazy"></div><div class="tx"><span class="n">01</span><h3>Sobremesa de chocolate</h3><p>Para dividir na mesa, com o café ao lado. Chega quentinha ou fria? Pergunte no WhatsApp.</p><a data-btn class="lk" href="https://wa.me/5554984074682?text=Oi%2C%20Romeu%20%26%20Julieta%21%20Vim%20pelo%20site%20e%20quero%20saber%20da%20sobremesa%20de%20chocolate." target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/doce.jpg" alt="Doce de colher" loading="lazy"></div><div class="tx"><span class="n">02</span><h3>Doce de colher</h3><p>Individual, na medida de um cafezinho da tarde ou de uma pausa só sua.</p><a data-btn class="lk" href="https://wa.me/5554984074682?text=Oi%2C%20Romeu%20%26%20Julieta%21%20Vim%20pelo%20site%20e%20quero%20saber%20dos%20doces%20de%20colher." target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="it" data-entra="foto"><div class="pic"><img src="img/bolo.jpg" alt="Bolo decorado" loading="lazy"></div><div class="tx"><span class="n">03</span><h3>Bolo decorado</h3><p>Para a data que merece enfeite. Conte a ocasião e a gente combina o bolo.</p><a data-btn class="lk" href="https://wa.me/5554984074682?text=Oi%2C%20Romeu%20%26%20Julieta%21%20Vim%20pelo%20site%20e%20quero%20um%20bolo%20decorado." target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="it wide" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Café bem tirado" loading="lazy"></div><div class="tx"><span class="n">04</span><h3>Café bem tirado</h3><p>Do jeito que os clientes elogiam: bem tirado, para acompanhar qualquer doce da vitrine.</p><a data-btn class="lk" href="https://wa.me/5554984074682?text=Oi%2C%20Romeu%20%26%20Julieta%21%20Vim%20pelo%20site%20e%20quero%20saber%20do%20caf%C3%A9." target="_blank" rel="noopener">Pedir este</a></div></article>
+<article class="it wide" data-entra="foto"><div class="pic"><img src="img/vitrine.jpg" alt="A vitrine do dia" loading="lazy"></div><div class="tx"><span class="n">05</span><h3>A vitrine do dia</h3><p>Tortas, bolos e doces expostos para escolher com os olhos. O que tem hoje muda: pergunte.</p><a data-btn class="lk" href="https://wa.me/5554984074682?text=Oi%2C%20Romeu%20%26%20Julieta%21%20Vim%20pelo%20site%20e%20quero%20saber%20o%20que%20tem%20na%20vitrine%20hoje." target="_blank" rel="noopener">Pedir este</a></div></article>
+</div></div></section>
+<section class="esc oc"><div class="w"><span class="rot">Para quando</span><h2>Um doce para cada ocasião</h2><ul><li><b>Aniversário</b><span>Bolo decorado para o parabéns.</span></li><li><b>Brunch</b><span>Quem foi elogia: tudo gostoso e com aparência apetitosa.</span></li><li><b>Café da tarde</b><span>Um doce e um café, sem pressa.</span></li><li><b>Presente</b><span>Doce bonito já é meio caminho do carinho.</span></li></ul></div></section>
+<div class="fr"><p data-palavras>Produtos frescos, café bem tirado e um lugar aconchegante para ficar.</p></div>
+<section class="lj-s"><div class="w"><span class="rot">A casa</span><h2>Passe aqui para tomar um café</h2>
+<div class="lj"><div class="pic" data-entra="foto"><img src="img/fachada.jpg" alt="Fachada da Romeu &amp; Julieta" loading="lazy" style="object-position:50% 20%"></div>
+<div class="col"><p>Cafeteria aconchegante e com atendimento que os clientes elogiam. Dá para ir com a família, com os amigos ou com o pet: aceitam.</p><address>R. 13 de Maio, 977<br>São Bento, Bento Gonçalves, RS</address><a data-btn class="bt" href="https://maps.google.com/?cid=259300642338181250" target="_blank" rel="noopener" style="background:var(--az);color:var(--creme)">Ver no mapa</a></div>
+<div class="pic" data-entra="foto"><img src="img/salao.jpg" alt="Salão da Romeu &amp; Julieta" loading="lazy"></div></div></div></section>
+<section class="esc"><div class="w"><span class="rot">Galeria</span><h2>Um pouco do ateliê</h2><div class="gl">
+<div class="pic" data-entra="foto"><img src="img/prateleira.jpg" alt="Prateleiras do ateliê" loading="lazy"></div>
+<div class="pic t" data-entra="foto"><img src="img/mesa.jpg" alt="Mesa posta com café" loading="lazy" style="object-position:30% 50%"></div>
+<div class="pic" data-entra="foto"><img src="img/arco.jpg" alt="Letreiro no salão" loading="lazy"></div></div></div></section>
+<section class="dp"><div class="w"><span class="rot">No Google</span><h2>Quem deu 5 estrelas</h2><div class="gr"><figure data-entra="sobe"><div class="st">★★★★★</div><blockquote>Participei do brunch, muito bom! Tudo era extremamente gostoso, produtos de qualidade e com uma aparência muito apetitosa. É uma experiência que vale a pena</blockquote><figcaption>Lucimar G. · no Google</figcaption></figure><figure data-entra="sobe"><div class="st">★★★★★</div><blockquote>Cafeteria muito aconchegante, atendimento maravilhoso!</blockquote><figcaption>Paola M. · no Google</figcaption></figure><figure data-entra="sobe"><div class="st">★★★★★</div><blockquote>BELO ATENDIMENTO, JULIANA.... PRODUTOS FRESCOS E DE BELA EXPOSIÇÃO.  CAFÉ BEM TIRADO, SERVIDO EM BELAS LOUÇAS . LOCAL LIMPO E EXTREMAMENTE AGRADÁVEL.</blockquote><figcaption>Luiz C. · no Google</figcaption></figure><figure data-entra="sobe"><div class="st">★★★★★</div><blockquote>Comida, ambiente, atendimento, música, tudo muito bom. Aceitam pet.</blockquote><figcaption>Davi M. · no Google</figcaption></figure></div></div></section>
+<section class="esc pd"><div class="w"><span class="rot">Monte o pedido</span><h2>O que vai hoje?</h2>
+<form data-pedido="5554984074682" data-oi="Oi, Romeu &amp; Julieta! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>Marque o que quiser</legend><label><input type="checkbox" value="sobremesa de chocolate">Sobremesa de chocolate</label><label><input type="checkbox" value="doce de colher">Doce de colher</label><label><input type="checkbox" value="bolo decorado">Bolo decorado</label><label><input type="checkbox" value="café">Café</label><label><input type="checkbox" value="doces da vitrine">Doces da vitrine</label></fieldset>
+<label for="det" style="border:0;padding:0;background:none">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Romeu &amp; Julieta! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5554984074682" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="fq"><div class="w" style="max-width:760px"><span class="rot">Dúvidas</span><h2>Antes de pedir</h2><div class="l"><details><summary>Como faço o pedido?</summary><p>Pelo WhatsApp: monte o pedido acima e envie. A mensagem já vai pronta.</p></details><details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa.</p></details><details><summary>Fazem entrega?</summary><p>Pergunte no WhatsApp.</p></details><details><summary>Posso ir aí?</summary><p>Pode. R. 13 de Maio, 977, São Bento, Bento Gonçalves. Aceitam pet, segundo um cliente.</p></details><details><summary>Qual o horário?</summary><p>Segunda das 12h às 18h30; terça a sábado das 9h às 18h30; domingo fechado.</p></details></div></div></section>
+<section class="esc hr"><div class="w"><span class="rot">Horário e endereço</span><h2>Vem tomar um café</h2><ul><li><span>Segunda</span><b>12h às 18h30</b></li><li><span>Terça a sábado</span><b>9h às 18h30</b></li><li><span>Domingo</span><b>Fechado</b></li></ul><address>R. 13 de Maio, 977<br>São Bento, Bento Gonçalves, RS</address><a data-btn class="bt" href="https://wa.me/5554984074682?text=Oi%2C%20Romeu%20%26%20Julieta%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></section>
+<footer>Romeu &amp; Julieta Ateliê de Doces e Cafeteria · Bento Gonçalves</footer>
+<div class="fixo" id="fx"><a data-btn class="bt" href="https://wa.me/5554984074682?text=Oi%2C%20Romeu%20%26%20Julieta%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir pelo WhatsApp</a></div>
+<script>(function(){var f=document.getElementById('fx');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script></body></html>
